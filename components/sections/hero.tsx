@@ -6,7 +6,7 @@ import { ArrowRight, ShieldCheck } from "lucide-react";
 import { ButtonLink } from "@/components/ui/button";
 import { GridBackground, Glow } from "@/components/common/grid-background";
 
-const ROTATING = ["Surveillance", "Power", "IT Equipment", "Data Centers"];
+const ROTATING = ["Security", "IT & Networks", "Power"];
 
 export function Hero() {
   const [index, setIndex] = React.useState(0);
@@ -66,9 +66,9 @@ export function Hero() {
             transition={{ duration: 0.6, delay: 0.15 }}
             className="mt-6 max-w-2xl text-pretty text-base text-muted sm:text-lg"
           >
-            Tech Mind Group designs, deploys and supports the technology that
-            keeps organizations secure, powered and connected — engineered end
-            to end, from consultation to lifetime support.
+            Tech Mind Group offers innovative solutions in Security, Information
+            Technology and Power — from security cameras and access control to
+            networking, VOIP and UPS — serving clients across Pakistan.
           </motion.p>
 
           <motion.div
@@ -93,10 +93,10 @@ export function Hero() {
             className="mt-12 flex flex-wrap items-center justify-center gap-x-8 gap-y-3 text-sm text-faint"
           >
             {[
-              "Surveillance & CCTV",
-              "12.5–1200+ KVA Power",
-              "IT & Networking",
-              "Data Centers",
+              "Security Cameras & Access Control",
+              "IT & Network Services",
+              "IP / VOIP Solutions",
+              "UPS (APC)",
             ].map((item) => (
               <span key={item} className="flex items-center gap-2">
                 <span className="h-1 w-1 rounded-full bg-accent-2" />

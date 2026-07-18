@@ -6,29 +6,28 @@ import { Reveal } from "@/components/common/reveal";
 import { Stats } from "@/components/sections/stats";
 import { Advantages } from "@/components/sections/advantages";
 import { CTA } from "@/components/sections/cta";
-import { siteConfig } from "@/lib/site-config";
 
 export const metadata: Metadata = {
   title: "About",
   description:
-    "Tech Mind Group is an Islamabad-based systems integrator delivering surveillance, power, IT and data-center solutions with a turnkey, reliability-first approach.",
+    "Tech Mind Group is an Islamabad-based company offering innovative solutions in Security, Information Technology and Power, serving clients across Pakistan.",
 };
 
 const PILLARS = [
   {
     icon: Eye,
     title: "Our vision",
-    body: "To be Pakistan's most dependable technology partner — the team organizations trust to secure, power and connect what matters most.",
+    body: "To serve clients across all of Pakistan — the trusted partner organizations rely on to secure, connect and power what matters most.",
   },
   {
     icon: Target,
     title: "Our mission",
-    body: "To make choosing and running technology effortless by delivering complete, turnkey solutions backed by genuine, lifetime support.",
+    body: "To provide innovative solutions in Security, Information Technology and Power, backed by dependable service and genuine support.",
   },
   {
     icon: Gauge,
     title: "Our approach",
-    body: "Right-sized engineering, reliable equipment and disciplined delivery — measured by uptime, cost control and client trust.",
+    body: "The right equipment, disciplined delivery and lasting support — measured by reliability, value and client trust.",
   },
 ];
 
@@ -43,7 +42,7 @@ export default function AboutPage() {
             <span className="text-gradient">the right way</span>
           </>
         }
-        description="In a new era where it is difficult for organizations to select technologies for their own use, Tech Mind Group provides turnkey solutions with services — so you get outcomes, not just equipment."
+        description="It gives us immense pleasure to introduce Tech Mind Group — offering innovative solutions in Security, Information Technology and Power, with a mission to serve clients across all of Pakistan."
       />
 
       {/* Story */}
@@ -61,17 +60,18 @@ export default function AboutPage() {
             />
             <Reveal className="flex flex-col gap-4 text-pretty text-muted">
               <p>
-                Founded in {siteConfig.established} and based in Blue Area,
-                Islamabad, Tech Mind Group brings together four disciplines that
-                most organizations otherwise have to source from separate
-                vendors: surveillance, power, IT equipment and data centers.
+                Based in Blue Area, Islamabad, Tech Mind Group brings together
+                three focus areas that most organizations otherwise have to
+                source from separate vendors: Security, Information Technology
+                and Power.
               </p>
               <p>
-                Pakistan continues to face growing power demand and an
-                ever-shifting technology landscape. We exist to take that
-                complexity off your plate — assessing your needs, engineering the
-                right system, deploying it cleanly and standing behind it with
-                preventive and corrective support.
+                Across seven services — security cameras and security equipment,
+                bio-metric and access control, UPS (APC), general supply, IT and
+                network equipment, LAN/WAN network services, and IP/VOIP
+                solutions — we take that complexity off your plate, assessing
+                your needs, supplying the right equipment and standing behind it
+                with dependable support.
               </p>
               <p>
                 The result is a single, accountable partner for the technology

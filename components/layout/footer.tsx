@@ -37,7 +37,7 @@ export function Footer() {
               {services.map((s) => (
                 <li key={s.slug}>
                   <Link
-                    href={`/services/${s.slug}`}
+                    href="/services"
                     className="text-sm text-muted transition-colors hover:text-accent-2"
                   >
                     {s.short}
@@ -104,7 +104,7 @@ export function Footer() {
             © {siteConfig.established}–present {siteConfig.name}. All rights
             reserved.
           </p>
-          <p>Surveillance · Power · IT Equipment · Data Centers</p>
+          <p>Security · Information Technology · Power</p>
         </div>
       </div>
     </footer>

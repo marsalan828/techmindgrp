@@ -4,8 +4,8 @@ import { Reveal } from "@/components/common/reveal";
 const STATS = [
   { value: "8", label: "Years delivering solutions", suffix: "+" },
   { value: "150", label: "Projects completed", suffix: "+" },
-  { value: "1200", label: "KVA power installed", suffix: "+" },
-  { value: "4", label: "Core solution areas", suffix: "" },
+  { value: "50", label: "Clients served", suffix: "+" },
+  { value: "7", label: "Services offered", suffix: "" },
 ];
 
 export function Stats() {

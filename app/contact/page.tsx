@@ -8,7 +8,7 @@ import { siteConfig } from "@/lib/site-config";
 export const metadata: Metadata = {
   title: "Contact",
   description:
-    "Get in touch with Tech Mind Group in Blue Area, Islamabad for surveillance, power, IT and data-center solutions. Request a free consultation or quote.",
+    "Get in touch with Tech Mind Group in Blue Area, Islamabad for Security, Information Technology and Power solutions. Request a free consultation or quote.",
 };
 
 export default function ContactPage() {
@@ -76,7 +76,7 @@ export default function ContactPage() {
               <div className="overflow-hidden rounded-2xl border border-line">
                 <iframe
                   title="Tech Mind Group location — Blue Area, Islamabad"
-                  src="https://www.google.com/maps?q=Blue+Area+Islamabad+Pakistan&output=embed"
+                  src="https://www.google.com/maps?q=33.7119799,73.0620003&z=17&output=embed"
                   className="h-56 w-full grayscale"
                   loading="lazy"
                   referrerPolicy="no-referrer-when-downgrade"

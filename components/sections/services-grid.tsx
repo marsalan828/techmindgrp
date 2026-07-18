@@ -11,14 +11,14 @@ export function ServicesGrid() {
           eyebrow="What we do"
           title={
             <>
-              Four disciplines,{" "}
-              <span className="text-gradient">one accountable partner</span>
+              Seven services across{" "}
+              <span className="text-gradient">Security, IT and Power</span>
             </>
           }
-          description="From securing a single site to powering and connecting an entire enterprise, we deliver each capability as a complete, supported solution."
+          description="From securing your premises to connecting and powering your operation, we deliver each service as a complete, supported solution."
         />
 
-        <div className="mt-14 grid gap-6 sm:grid-cols-2 lg:grid-cols-2">
+        <div className="mt-14 grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
           {services.map((service, i) => (
             <Reveal key={service.slug} delay={i * 0.08}>
               <ServiceCard service={service} className="h-full" />
